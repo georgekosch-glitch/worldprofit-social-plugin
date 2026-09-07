@@ -63,6 +63,16 @@ After explicit approval, use an available connected social tool when one is inst
 
 After submission, confirm the visible result and report the platform, timestamp, and post URL when available. Do not repeatedly submit after an ambiguous result; inspect first to avoid duplicates.
 
+## Reliable image upload workflow
+
+Use the browser's file-chooser event for media uploads rather than typing a path into a native picker. Arm the file-chooser listener immediately before the click that actually opens the chooser, then set the approved image on the returned chooser. Do not wait for a chooser after an earlier navigation or composer-opening click.
+
+- Facebook Page and group: open the post composer, arm the file-chooser listener, then click the actual **Photo/video** control. Set the image on that chooser and confirm that the preview is visible before submission.
+- LinkedIn personal profile and company Page: open the composer and click **Media** or **Add media** first to enter the media editor. Only then arm the file-chooser listener and click **Upload from computer**. If a normal click on that control is intercepted or times out, refresh the accessibility snapshot and activate the same visible control through its accessibility element while the listener remains pending.
+- Instagram and X: arm the listener immediately before **Select from computer** or the media-upload control, set the approved image, and verify the preview before continuing.
+
+Treat a missing preview as an upload failure and do not submit. If the expected chooser does not appear, cancel the pending listener, refresh the current UI state, and retry the upload step once using the verified control. Before any further retry, inspect the composer for an attached image or a live post so an ambiguous result cannot create a duplicate.
+
 ## Facebook group destination
 
 Saved Worldprofit official group: https://www.facebook.com/groups/worldprofit
