@@ -1,6 +1,6 @@
 ---
 name: worldprofit-social-posts
-description: Create image-enhanced Worldprofit social posts for its Facebook page and official group, X account, LinkedIn personal profile, and LinkedIn company Page, and Instagram feed, obtain explicit approval, and then publish or schedule the approved versions. Use for Worldprofit social campaigns, post drafts, content calendars, and approved posting.
+description: Create image-enhanced Worldprofit social posts for its Facebook Page and official group, X account, LinkedIn personal profile and company Page, Instagram feed, and Pinterest boards. Obtain explicit approval before publishing or scheduling approved versions. Use for Worldprofit social campaigns, post drafts, content calendars, and approved posting.
 ---
 
 # Worldprofit Social Posts
@@ -34,6 +34,7 @@ Produce distinct versions rather than copying one caption verbatim:
 - LinkedIn personal profile: use a personal professional perspective, a useful takeaway, and a natural invitation to discuss.
 - LinkedIn company Page: use Worldprofit's brand voice, business value, and a clear call to action. Prepare a distinct caption from the personal-profile version.
 - Instagram feed: create an image-led caption with a clear opening, useful context, and restrained relevant hashtags. Include the final image crop and alt text for approval. Verify any proposed link-in-bio destination before using that call to action.
+- Pinterest: draft a Pin title and description around the topic people would search for, plus the outbound link, alt text, and final artwork. Aim for a 2:3 portrait image (1000 × 1500 pixels) for new artwork. Review the title and description against current composer limits.
 - X: concise and immediately understandable, within the platform's current post limit, with only useful hashtags or mentions.
 
 For each campaign, prepare an approval package containing:
@@ -41,6 +42,7 @@ For each campaign, prepare an approval package containing:
 - the exact Facebook Page and group text, labeled separately for the requested destinations;
 - the exact X text;
 - the exact Instagram feed caption when requested;
+- the exact Pinterest title, description, outbound link, alt text, and artwork, labeled with the Pinterest profile and board or section, when included;
 - the exact LinkedIn personal-profile and company-Page text, labeled separately when requested;
 - the final image or images, their exact on-image wording, and meaningful alt text;
 - destination links and any tracking parameters;
@@ -59,7 +61,7 @@ Approval for one platform or posting identity does not authorize another. Linked
 
 ## Publish now
 
-After explicit approval, use an available connected social tool when one is installed. Otherwise use browser control with the user's already authenticated Facebook, X, LinkedIn, and Instagram sessions. Verify the destination account and preview immediately before submission. Stop for the user if login, multi-factor authentication, account selection, permissions, or a platform warning requires judgment.
+After explicit approval, use an available connected social tool when one is installed. Otherwise use browser control with the user's already authenticated social sessions. Verify the destination account and preview immediately before submission. Stop for the user if login, multi-factor authentication, account selection, permissions, or a platform warning requires judgment.
 
 After submission, confirm the visible result and report the platform, timestamp, and post URL when available. Do not repeatedly submit after an ambiguous result; inspect first to avoid duplicates.
 
@@ -70,6 +72,7 @@ Use the browser's file-chooser event for media uploads rather than typing a path
 - Facebook Page and group: open the post composer, arm the file-chooser listener, then click the actual **Photo/video** control. Set the image on that chooser and confirm that the preview is visible before submission.
 - LinkedIn personal profile and company Page: open the composer and click **Media** or **Add media** first to enter the media editor. Only then arm the file-chooser listener and click **Upload from computer**. If a normal click on that control is intercepted or times out, refresh the accessibility snapshot and activate the same visible control through its accessibility element while the listener remains pending.
 - Instagram and X: arm the listener immediately before **Select from computer** or the media-upload control, set the approved image, and verify the preview before continuing.
+- Pinterest: open **Create Pin**, arm the listener immediately before opening the image chooser, and attach the approved Pin image. Check the rendered crop in the preview.
 
 Treat a missing preview as an upload failure and do not submit. If the expected chooser does not appear, cancel the pending listener, refresh the current UI state, and retry the upload step once using the verified control. Before any further retry, inspect the composer for an attached image or a live post so an ambiguous result cannot create a duplicate.
 
@@ -104,6 +107,20 @@ Saved Instagram account: @worldprofit — https://www.instagram.com/worldprofit/
 Use this destination whenever Instagram is requested; do not ask for the URL again unless the user changes accounts. Scope is feed image posts only. Do not create Stories, Reels, or video posts unless the user explicitly expands scope. Default to a single image; use a carousel only when requested and approve all images and their order.
 
 Use the authenticated Instagram browser session or an available connected tool that supports feed publishing. Verify the active account is @worldprofit and inspect the feed-post preview, image crop, caption, and available alt-text controls before publishing. Check current media requirements in the publishing interface rather than assuming fixed limits. Saved account details do not establish authentication or API access. If sign-in or account access is missing, ask the user to complete it; never request credentials in chat. After posting, verify the feed post and record its URL. Apply the same explicit approval and duplicate-prevention rules as other platforms.
+
+## Pinterest destination and scope
+
+Saved Pinterest profile: George Kosch (@georgekosch), https://ca.pinterest.com/georgekosch/
+
+Default board: **Worldprofit Packages Services & More**, https://ca.pinterest.com/georgekosch/worldprofit-packages-services-more/
+
+Publish organic, single-image Pins to the default board for Pinterest and all-destinations campaigns unless George specifies another board. Honor an explicitly limited list, including “all six” for the original six destinations. If an account or board still needs confirmation, prepare the Pinterest draft and identify the missing destination in the approval package. The other approved posts can proceed independently.
+
+Use the saved links to resolve the posting profile and default board. Ask only if the approved destination is unavailable or ambiguous. Verify the active profile before uploading. Verify the profile and selected board or section before publishing. Changing the approved profile, board, image, title, description, link, or alt text requires renewed approval.
+
+Use a connected tool if it supports the exact Pin fields and board. Otherwise use the signed-in Pinterest session on the posting computer. In **Create Pin**, attach the approved image and enter the title, description, and outbound link. Select the approved board or section, then use **More options** for alt text when exposed there. Verify the entire preview before submitting. If Pinterest does not offer a control for an approved field, keep the Pin pending and report the missing field.
+
+After publishing, confirm the Pin on the approved board and report its direct URL. If the result is unclear, check that board for the exact Pin before attempting a retry. When scheduling, use Pinterest's native option if the account and requested time support it, then verify the scheduled Pin and time on the profile. Follow the scheduling workflow below if the native option is unavailable.
 
 ## Schedule
 
