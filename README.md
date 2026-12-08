@@ -19,4 +19,4 @@ Instagram uses https://www.instagram.com/worldprofit/ by default, for feed image
 
 The official Facebook group is saved as https://www.facebook.com/groups/worldprofit. Group posts are drafted and approved separately from Page posts. Posting requires an authenticated identity with group access. Submissions awaiting moderator approval remain pending.
 
-For Pinterest, sign in on the posting computer and confirm the Pinterest profile and an existing default board for Worldprofit. The approval package includes the exact Pin title, description, destination link, artwork, alt text, and board. Pinterest joins future all-destinations campaigns after destination setup. Use native scheduling when available.
+For Pinterest, sign in as [George Kosch (@georgekosch)](https://ca.pinterest.com/georgekosch/) on the posting computer. The default board is [Worldprofit Packages Services & More](https://ca.pinterest.com/georgekosch/worldprofit-packages-services-more/). The approval package includes the exact Pin title, description, destination link, artwork, alt text, and board. Pinterest is included in all-destinations campaigns. Use native scheduling when available.

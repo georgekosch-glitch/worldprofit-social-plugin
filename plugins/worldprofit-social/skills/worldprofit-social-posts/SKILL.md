@@ -110,9 +110,13 @@ Use the authenticated Instagram browser session or an available connected tool t
 
 ## Pinterest destination and scope
 
-Publish organic, single-image Pins to an existing board on the confirmed Worldprofit Pinterest profile. Include Pinterest in future all-destinations campaigns once the profile and default board are confirmed. Honor an explicitly limited list, including “all six” for the original six destinations. If an account or board still needs confirmation, prepare the Pinterest draft and identify the missing destination in the approval package. The other approved posts can proceed independently.
+Saved Pinterest profile: George Kosch (@georgekosch), https://ca.pinterest.com/georgekosch/
 
-Reuse the confirmed profile and board, or ask for their links if they are unknown or ambiguous. Verify the active profile before uploading. Verify the profile and selected board or section before publishing. Changing the approved profile, board, image, title, description, link, or alt text requires renewed approval.
+Default board: **Worldprofit Packages Services & More**, https://ca.pinterest.com/georgekosch/worldprofit-packages-services-more/
+
+Publish organic, single-image Pins to the default board for Pinterest and all-destinations campaigns unless George specifies another board. Honor an explicitly limited list, including “all six” for the original six destinations. If an account or board still needs confirmation, prepare the Pinterest draft and identify the missing destination in the approval package. The other approved posts can proceed independently.
+
+Use the saved links to resolve the posting profile and default board. Ask only if the approved destination is unavailable or ambiguous. Verify the active profile before uploading. Verify the profile and selected board or section before publishing. Changing the approved profile, board, image, title, description, link, or alt text requires renewed approval.
 
 Use a connected tool if it supports the exact Pin fields and board. Otherwise use the signed-in Pinterest session on the posting computer. In **Create Pin**, attach the approved image and enter the title, description, and outbound link. Select the approved board or section, then use **More options** for alt text when exposed there. Verify the entire preview before submitting. If Pinterest does not offer a control for an approved field, keep the Pin pending and report the missing field.
 
