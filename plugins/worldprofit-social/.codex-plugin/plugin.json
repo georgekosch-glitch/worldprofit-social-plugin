@@ -1,7 +1,7 @@
 {
   "name": "worldprofit-social",
-  "version": "0.7.0",
-  "description": "Create branded, image-enhanced Worldprofit posts for the Facebook Page and group, X, LinkedIn, Instagram feed, and Pinterest, then publish or schedule them after approval.",
+  "version": "0.8.0",
+  "description": "Prepare branded Worldprofit social posts and one illustrated blog draft with a resource box per campaign. Say “social only” to skip the article. Approve each external action separately.",
   "author": {
     "name": "Worldprofit",
     "url": "https://worldprofit.com"
@@ -16,13 +16,15 @@
     "marketing",
     "linkedin",
     "instagram",
-    "pinterest"
+    "pinterest",
+    "blog",
+    "articles"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Worldprofit Social",
-    "shortDescription": "Create, approve, publish, and schedule branded social posts.",
-    "longDescription": "Drafts Worldprofit posts for the Facebook Page and official group, X, LinkedIn personal profile and company Page, Instagram feed, and Pinterest image Pins. Creates detailed, creative images with readable headlines reflecting each post's message and requires approval before publishing or scheduling each destination.",
+    "shortDescription": "Social posts and blog drafts",
+    "longDescription": "Create posts for the Worldprofit Facebook Page and group, X, both LinkedIn destinations, Instagram feed and Pinterest. Each new campaign includes one original article, landscape cover, alt text and a resource box with your link. Say “social only” to skip the blog. Review drafts in chat and approve saving to Worldprofit Studio, blog publication and social posting separately.",
     "developerName": "Worldprofit",
     "category": "Marketing",
     "capabilities": [

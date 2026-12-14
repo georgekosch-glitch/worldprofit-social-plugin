@@ -1,6 +1,24 @@
 # Worldprofit Social Codex Plugin
 
-Create branded, image-enhanced posts for the Worldprofit Facebook page and official group, X account, and LinkedIn personal profile and company Page, plus Instagram feed posts for @worldprofit and Pinterest image Pins, with an explicit approval step before publishing or scheduling.
+Prepare branded posts for the Worldprofit Facebook Page and official group, X, LinkedIn personal profile and company Page, Instagram feed and Pinterest. Each new campaign includes **one Worldprofit Blog draft** by default, even when you share across all seven destinations.
+
+## Try it
+
+- “Prepare a campaign for all seven destinations about how to plan a week of affiliate ads. Use this video and my signup link.”
+- “Social only. Write a Facebook group post about Friday’s training.”
+- “Update the example in this article and keep my resource box and tracking link.”
+
+**Social only**, **no blog** and **skip the blog** all skip the article, cover and blog editor. You can still create the usual social artwork. Editing a campaign, retrying a post or scheduling approved content keeps the existing work.
+
+## Review the blog draft
+
+Review the headline, byline, complete article, landscape cover and alt text in chat. The resource box has its own heading, copy, button label and exact link. Supply your preferred resource text or let the plugin propose one for that topic. Article and resource HTML are ready for the two editors in [Worldprofit Studio](https://worldprofit.com/blog/admin/).
+
+1. **Save a draft** when you are happy with the package. This requires approval for the draft and image upload, plus a signed-in blog editor. The article stays private. Anyone with the uploaded cover URL may be able to view the image.
+2. **Review the saved preview** and Studio’s topic and SEO suggestions. Approve any changes before applying them.
+3. **Publish or schedule the article** only when you choose. Approve the social posts separately. To send readers to the article, publish it first and approve the social copy with its verified public link.
+
+You can approve the social posts while leaving the article in chat. Sharing an existing article from [Worldprofit Blog](https://worldprofit.com/blog/) reuses its public URL by default.
 
 ## Install in Codex
 
