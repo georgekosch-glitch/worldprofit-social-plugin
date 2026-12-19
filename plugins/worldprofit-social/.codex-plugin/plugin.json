@@ -1,7 +1,7 @@
 {
   "name": "worldprofit-social",
-  "version": "0.8.0",
-  "description": "Prepare branded Worldprofit social posts and one illustrated blog draft with a resource box per campaign. Say “social only” to skip the article. Approve each external action separately.",
+  "version": "0.9.0",
+  "description": "Prepare branded Worldprofit posts for eight social destinations including the Worldprofit Community, plus one illustrated blog draft with a resource box per campaign. Say “social only” to skip the article. Approve each external action separately.",
   "author": {
     "name": "Worldprofit",
     "url": "https://worldprofit.com"
@@ -17,6 +17,7 @@
     "linkedin",
     "instagram",
     "pinterest",
+    "community",
     "blog",
     "articles"
   ],
@@ -24,7 +25,7 @@
   "interface": {
     "displayName": "Worldprofit Social",
     "shortDescription": "Social posts and blog drafts",
-    "longDescription": "Create posts for the Worldprofit Facebook Page and group, X, both LinkedIn destinations, Instagram feed and Pinterest. Each new campaign includes one original article, landscape cover, alt text and a resource box with your link. Say “social only” to skip the blog. Review drafts in chat and approve saving to Worldprofit Studio, blog publication and social posting separately.",
+    "longDescription": "Create posts for the Worldprofit Facebook Page and group, X, both LinkedIn destinations, Instagram feed, Pinterest and the Worldprofit Community. Each new campaign includes one original article, landscape cover, alt text and a resource box with your link. Say “social only” to skip the blog. Review drafts in chat and approve saving to Worldprofit Studio, blog publication and social posting separately.",
     "developerName": "Worldprofit",
     "category": "Marketing",
     "capabilities": [
@@ -35,7 +36,7 @@
     ],
     "websiteURL": "https://worldprofit.com",
     "defaultPrompt": [
-      "Create Worldprofit posts for our Facebook Page and official group, X, both LinkedIn destinations, the @worldprofit Instagram feed, and Pinterest.",
+      "Create Worldprofit posts for all eight social destinations, including our Facebook Page and official group, X, both LinkedIn destinations, the @worldprofit Instagram feed, Pinterest and Worldprofit Community.",
       "Prepare this campaign for approval.",
       "Schedule my approved Worldprofit posts."
     ],

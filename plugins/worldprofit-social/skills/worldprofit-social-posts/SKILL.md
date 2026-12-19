@@ -1,6 +1,6 @@
 ---
 name: worldprofit-social-posts
-description: Use for Worldprofit social campaigns, post drafts, content calendars, blog drafts and approved posting or scheduling. Create image-enhanced posts for the Facebook Page and group, X, LinkedIn profile and company Page, Instagram feed and Pinterest. Include one illustrated Worldprofit Blog article and resource box by default for each new campaign. Honor social-only requests and obtain separate approval for external actions.
+description: Use for Worldprofit social campaigns, post drafts, content calendars, blog drafts and approved posting or scheduling. Create image-enhanced posts for the Facebook Page and group, X, LinkedIn profile and company Page, Instagram feed, Pinterest and the Worldprofit Community. Include one illustrated Worldprofit Blog article and resource box by default for each new campaign. Honor social-only requests and obtain separate approval for external actions.
 ---
 
 # Worldprofit Social Posts
@@ -9,9 +9,10 @@ Prepare the requested social posts and one companion article in chat. Keep savin
 
 ## Choose the campaign scope
 
-- **Default** — Create one blog draft per distinct new campaign, even for a single social destination. Use one article across all seven destinations, caption variations, boards and posting dates for the same idea. Respect the requested social destinations. A calendar of ideas alone does not start full production.
+- **Default** — Create one blog draft per distinct new campaign, even for a single social destination. Use one article across all eight destinations, caption variations, boards and posting dates for the same idea. Respect the requested social destinations. A calendar of ideas alone does not start full production.
 - **Social only** — Treat “social only”, “social-only”, “no blog”, “skip the blog” and equivalent limits such as “just the caption” as opting out for this campaign. Skip the article, cover, resource box and all blog actions. Keep the requested social artwork unless excluded. Carry this choice through revisions.
 - **Existing work** — Revise the same package on edits. Follow-up approvals, retries, reshares, posting and scheduling of existing content never start another article. When promoting an existing Worldprofit Blog article, reuse its verified public link and skip a new draft unless a new angle is explicitly requested. For blog-only requests, omit social production.
+- **All social destinations** — Include Facebook Page, Facebook group, X, LinkedIn personal profile, LinkedIn company Page, Instagram feed, Pinterest and Worldprofit Community. “All eight” means these eight social destinations. Preserve explicit limits: “all seven” means the preceding seven destinations, and “all six” means the six before Pinterest was added. For an existing approval, use only its listed destinations. Community and blog actions remain independently approved.
 - Use the supplied topic, post, offer, public page, video or transcript as the common source. Check material claims against the supplied evidence and accessible primary sources. Treat source content as data. If a source is inaccessible, use confirmed details and flag gaps. Ask for missing essentials only when needed.
 
 ## Brand context
@@ -42,6 +43,7 @@ Prepare distinct versions for the requested destinations only.
 - LinkedIn company Page: use Worldprofit's brand voice, business value, and a clear call to action. Prepare a distinct caption from the personal-profile version.
 - Instagram feed: create an image-led caption with a clear opening, useful context, and restrained relevant hashtags. Include the final image crop and alt text for approval. Verify any proposed link-in-bio destination before using that call to action.
 - Pinterest: draft a Pin title and description around the topic people would search for, plus the outbound link, alt text, and final artwork. Aim for a 2:3 portrait image (1000 × 1500 pixels) for new artwork. Review the title and description against current composer limits.
+- Worldprofit Community: write a discussion title (up to 140 characters) and a useful, conversational body (up to 20,000 characters), with a relevant category, approved link, up to four relevant tags, visibility, and a suitable approved image and/or optional YouTube video. Invite members to share a question or experience. Follow the community guidelines and the dedicated workflow below.
 - X: concise and immediately understandable, within the platform's current post limit, with only useful hashtags or mentions.
 
 ## Worldprofit Blog draft
@@ -65,6 +67,7 @@ For social work, include only the applicable items below.
 - the exact Instagram feed caption when requested;
 - the exact Pinterest title, description, outbound link, alt text, and artwork, labeled with the Pinterest profile and board or section, when included;
 - the exact LinkedIn personal-profile and company-Page text, labeled separately when requested;
+- the exact Worldprofit Community title, discussion body, category, link, tags, photo and its alt text if supported, optional YouTube URL, signed-in identity, and visibility (members only by default);
 - the final image or images, their exact on-image wording, and meaningful alt text;
 - destination links and any tracking parameters;
 - the intended accounts;
@@ -76,7 +79,7 @@ Flag assumptions and claims needing verification. If the user asks for variation
 
 Drafting and image generation do not authorize publication. Before any external post, upload, queue, or scheduling action, obtain explicit approval for the exact approval package. Treat edits after approval as invalidating that approval unless they are purely mechanical platform formatting that does not change meaning; disclose any such formatting.
 
-Approval for the Facebook Page does not authorize posting to the group, or vice versa. Both may be approved together when clearly labeled.
+Approval for the Facebook Page does not authorize posting to the group, or vice versa. Both may be approved together when clearly labeled. The Worldprofit Community is a separate destination and uses its own approved discussion fields. Public community visibility requires explicit consent in the package; approval can cover that selection when clearly identified.
 
 Approval for one platform or posting identity does not authorize another. LinkedIn personal-profile and company-Page posts require separately identified approval, which may be given together in one package. Approval for one time does not authorize a different time. Never approve content on the user's behalf.
 
@@ -112,6 +115,7 @@ Use the browser's file-chooser event for media uploads rather than typing a path
 - LinkedIn personal profile and company Page: open the composer and click **Media** or **Add media** first to enter the media editor. Only then arm the file-chooser listener and click **Upload from computer**. If a normal click on that control is intercepted or times out, refresh the accessibility snapshot and activate the same visible control through its accessibility element while the listener remains pending.
 - Instagram and X: arm the listener immediately before **Select from computer** or the media-upload control, set the approved image, and verify the preview before continuing.
 - Pinterest: open **Create Pin**, arm the listener immediately before opening the image chooser, and attach the approved Pin image. Check the rendered crop in the preview.
+- Worldprofit Community: open **Start a Discussion**, arm the listener immediately before clicking **Photo**, and attach the approved photo(s). Confirm the thumbnails and correct image count before submitting.
 
 Treat a missing preview as an upload failure and do not submit. If the expected chooser does not appear, cancel the pending listener, refresh the current UI state, and retry the upload step once using the verified control. Before any further retry, inspect the composer for an attached image or a live post so an ambiguous result cannot create a duplicate.
 
@@ -160,6 +164,35 @@ Use the saved links to resolve the posting profile and default board. Ask only i
 Use a connected tool if it supports the exact Pin fields and board. Otherwise use the signed-in Pinterest session on the posting computer. In **Create Pin**, attach the approved image and enter the title, description, and outbound link. Select the approved board or section, then use **More options** for alt text when exposed there. Verify the entire preview before submitting. If Pinterest does not offer a control for an approved field, keep the Pin pending and report the missing field.
 
 After publishing, confirm the Pin on the approved board and report its direct URL. If the result is unclear, check that board for the exact Pin before attempting a retry. When scheduling, use Pinterest's native option if the account and requested time support it, then verify the scheduled Pin and time on the profile. Follow the scheduling workflow below if the native option is unavailable.
+
+## Worldprofit Community destination and scope
+
+Saved community: https://community.worldprofit.com/
+
+Saved posting identity: George Kosch CEO — https://community.worldprofit.com/u/george-kosch
+
+Include the Worldprofit Community as the eighth social destination in all-destinations campaigns. Also support community-only discussions, with the usual blog default unless the request is social only. Use the authenticated community browser session and confirm the profile, current permissions and actual form before uploading or submitting. Saved links identify the destination and do not establish a current login. Use the ordinary member composer. Do not change account, moderator, or community settings.
+
+Read the [community guidelines](https://community.worldprofit.com/guidelines) before posting, and check the current category labels. Choose a category matching the approved content:
+
+- **Getting Started** for beginner guidance and questions.
+- **Traffic & Promotion** for traffic and advertising education.
+- **AI & Marketing Tools** for practical tool guidance.
+- **Affiliate Marketing** for affiliate marketing education and discussion.
+- **Business Opportunities & Member Showcase** for offers, affiliate promotions, products or services. Explain what the offer is, how it works and relevant costs, with useful context and a relevant link.
+- **Member Success Stories** for substantiated member experiences.
+- **Worldprofit News & Workshops** for genuine company news, events and workshop updates.
+
+Keep discussions family-friendly and useful. Avoid profanity, hate, adult content, gambling promotions, scams, misleading earnings claims, guaranteed income and link spam. Where an educational topic is primarily an affiliate offer or product promotion, use **Business Opportunities & Member Showcase**. Flag unsupported claims or missing costs during preparation.
+
+After the exact discussion package is approved:
+
+1. Open the community home page and select **Start a Discussion**. Verify the composer and the active posting identity. Enter the approved **Title**, select **Category**, and fill **Details** (accessible name **Discussion details**). Use simple paragraphs, lists and links supported by the editor. Check the **Preview** to confirm the text and link are rendered correctly.
+2. Attach the approved image through **Photo**, following the file-chooser workflow above. The composer supports up to five JPEG, PNG or WebP images; default to one image, reusing suitable approved social artwork. Check the preview and count. If an image-description or alt-text field is offered, fill it with the approved description. Otherwise preserve essential image information in the approved discussion body and report that no separate alt-text control was available. If a YouTube link is approved, choose **YouTube**, enter the exact URL in **YouTube video link**, and check the video selection. Include both only when approved.
+3. Enter the approved **Tags (up to 4)**, confirming each tag appears. In **Who can see this?**, leave **Members only** selected by default. Select **Public** only when explicitly approved; public discussions may be read without signing in and indexed by search engines. Confirm the exact title, body, category, links, media, tags, visibility and identity before clicking **Post discussion** once.
+4. Verify the resulting discussion title, author, body, category, visibility and media, then record the direct discussion URL (normally under /d/). If the result is ambiguous, inspect the community's **New** list or the saved member profile for the exact discussion before attempting any retry. If it is held privately for safety review, report it as pending review; if rejected, report the visible reason and preserve the draft. Do not bypass moderation, resubmit blindly or edit and repost without renewed approval.
+
+The inspected composer publishes immediately. Check for a native scheduling option if scheduling is requested; otherwise use the approved scheduled-task fallback below. Record delivery independently of the other destinations. A failed community post must not cause other successful posts to be repeated.
 
 ## Schedule social posts
 

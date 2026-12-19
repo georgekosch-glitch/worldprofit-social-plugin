@@ -1,10 +1,10 @@
 # Worldprofit Social Codex Plugin
 
-Prepare branded posts for the Worldprofit Facebook Page and official group, X, LinkedIn personal profile and company Page, Instagram feed and Pinterest. Each new campaign includes **one Worldprofit Blog draft** by default, even when you share across all seven destinations.
+Prepare branded posts for the Worldprofit Facebook Page and official group, X, LinkedIn personal profile and company Page, Instagram feed, Pinterest and the Worldprofit Community. Each new campaign includes **one Worldprofit Blog draft** by default, even when you share across all eight destinations.
 
 ## Try it
 
-- “Prepare a campaign for all seven destinations about how to plan a week of affiliate ads. Use this video and my signup link.”
+- “Prepare a campaign for all eight destinations about how to plan a week of affiliate ads. Use this video and my signup link.”
 - “Social only. Write a Facebook group post about Friday’s training.”
 - “Update the example in this article and keep my resource box and tracking link.”
 
@@ -29,7 +29,7 @@ codex plugin add worldprofit-social@worldprofit
 
 Restart Codex and begin a new task after installation.
 
-Publishing can use authenticated Facebook, X, LinkedIn, Instagram, and Pinterest browser sessions on the computer where Codex is running. Browser logins are not stored in this repository or transferred between computers.
+Publishing can use authenticated Facebook, X, LinkedIn, Instagram, Pinterest, and Worldprofit Community browser sessions on the computer where Codex is running. Browser logins are not stored in this repository or transferred between computers.
 
 The plugin includes the confirmed LinkedIn profile and company Page URLs. Sign in on the posting computer. Company Page posting requires permission to publish as that Page. Each destination is included separately in the approval package.
 
@@ -38,3 +38,5 @@ Instagram uses https://www.instagram.com/worldprofit/ by default, for feed image
 The official Facebook group is saved as https://www.facebook.com/groups/worldprofit. Group posts are drafted and approved separately from Page posts. Posting requires an authenticated identity with group access. Submissions awaiting moderator approval remain pending.
 
 For Pinterest, sign in as [George Kosch (@georgekosch)](https://ca.pinterest.com/georgekosch/) on the posting computer. The default board is [Worldprofit Packages Services & More](https://ca.pinterest.com/georgekosch/worldprofit-packages-services-more/). The approval package includes the exact Pin title, description, destination link, artwork, alt text, and board. Pinterest is included in all-destinations campaigns. Use native scheduling when available.
+
+Worldprofit Community uses [community.worldprofit.com](https://community.worldprofit.com/) and the saved [George Kosch CEO](https://community.worldprofit.com/u/george-kosch) identity. The discussion approval includes a title, body, category, link, image, optional YouTube video, tags, and visibility. Members-only visibility is the default; public visibility requires consent. Follow the [community guidelines](https://community.worldprofit.com/guidelines), including the Business Opportunities & Member Showcase category for promotional offers. Verify the discussion URL after posting and report submissions held for safety review as pending. “All eight” or “all destinations” includes the community; “all seven” retains the previous seven social destinations. Blog approval remains separate.
